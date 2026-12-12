@@ -2,7 +2,7 @@
 <p align="center"><strong>Computer Engineering | Embedded Systems · Robotics · Digital Hardware · AI</strong></p>
 <p align="center">American University of Sharjah, UAE · Expected graduation: December 2027<br/>Open to Summer 2027 Engineering Internship Opportunities</p>
 
-<p align="center"><a href="https://linkedin.com/in/rouda-alawadhi-534b2428a">LinkedIn</a> · <a href="mailto:roudayalawadhi@gmail.com">Email me</a></p>
+<p align="center"><a href="https://linkedin.com/in/rouda-alawadhi-534b2428a">LinkedIn</a></p>
 
 ---
 
