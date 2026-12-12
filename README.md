@@ -1,6 +1,8 @@
 <h1 align="center">Rouda Alawadhi</h1>
 <p align="center"><strong>Computer Engineering | Embedded Systems · Robotics · Digital Hardware · AI</strong></p>
-<p align="center">American University of Sharjah, UAE<br/>Open to Summer 2027 Engineering Internship Opportunities</p>
+<p align="center">American University of Sharjah, UAE · Expected graduation: December 2027<br/>Open to Summer 2027 Engineering Internship Opportunities</p>
+
+<p align="center"><a href="https://linkedin.com/in/rouda-alawadhi-534b2428a">LinkedIn</a> · <a href="mailto:roudayalawadhi@gmail.com">Email me</a></p>
 
 ---
 
@@ -17,7 +19,7 @@ I enjoy turning technical concepts into practical engineering solutions — from
 | [**SALAMAH — Road Safety Decision Support**](https://github.com/ralawadhi05/SALAMAH-A-SIMULATION-AND-DECISION--SUPPORT-SYSTEM-FOR-ROAD-SAFETY-PLANNING) | Senior design architecture integrating statistical crash-risk estimation, geospatial analytics, machine learning and evidence-based intervention simulation. |
 | [**STM32 Self-Balancing Robot**](https://github.com/ralawadhi05/STM32-Self-Balancing-Robot-Project-) | Two-wheel robotic prototype with IMU sensor fusion, encoder feedback, cascaded PI/PID control and FreeRTOS task scheduling. |
 | [**Guard the Vault — Arcade System**](https://github.com/ralawadhi05/Guard-The-Vault-Arcade-Game) | Integrated Java game, embedded controller, bidirectional serial communication and custom physical cabinet. My contributions include hardware integration, cabinet development and beam-motion algorithms. |
-| [**Verilog Matrix Multiplication Accelerator**](https://github.com/ralawadhi05/Verilog-Matrix-Multiplication-Accelerator) | Independently designed 4 × 4 matrix multiplication engine with instruction decoding, FSM control, multiply-accumulate datapath and a self-checking testbench. |
+| [**Verilog Matrix Multiplication Accelerator**](https://github.com/ralawadhi05/Verilog-Matrix-Multiplication-Accelerator) | Co-designed 4 × 4 matrix multiplication engine with instruction decoding, FSM control, multiply-accumulate datapath and a self-checking testbench. |
 | [**AI Campus Delivery Scheduler**](https://github.com/ralawadhi05/AI-Campus-Delivery-Scheduler) | Python constraint satisfaction solver using recursive backtracking, feasibility checks and branch-and-bound optimization. |
 | [**Embedded & Cyber-Physical Systems**](https://github.com/ralawadhi05/Embedded-and-Cyber-Physical-Systems-COE411-) | Nine practical engineering laboratories covering STM32 peripherals, FreeRTOS synchronization, MQTT communication and TinyML, supported by original experimental evidence. |
 
@@ -47,7 +49,8 @@ These repositories document academic engineering work through source implementat
 
 ## Beyond engineering
 
-- **UAE National Archery Team athlete** — national gold and silver medalist, and Arab competition silver medalist.
+- **UAE National Archery Team athlete** — Arab-level team gold medalist and individual bronze medalist.
+- **Chief Science Officer (CSO) — UAE-Kuwait STEM Leadership Program (2023)** — participated in interviews and received a certificate.
 - **International University Program** — international academic experience in South Korea.
 
 Competitive sport and international education have shaped my approach to discipline, teamwork, adaptability and continuous improvement.
